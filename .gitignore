@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.ipynb_checkpoints/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data & Artifacts
+data/*.csv
+serving/artifacts/*
+!serving/artifacts/.gitkeep
+
+# Streamlit & cache
+.streamlit/
+.streamlit_cache/
+**/.pytest_cache/
+
+# Logs & temp
+*.log
+*.tmp
+*.temp
